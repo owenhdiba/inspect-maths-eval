@@ -1,0 +1,6 @@
+services:
+  default:
+    build:
+      dockerfile: Dockerfile
+    init: true
+    command: tail -f /dev/null
